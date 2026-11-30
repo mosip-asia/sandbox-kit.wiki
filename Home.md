@@ -2,6 +2,7 @@ Welcome to the Sandbox Kit wiki. Sandbox Kit helps you deploy and operate repeat
 
 ## Get started
 
+- [Why Sandbox Kit](https://github.com/mosip-asia/sandbox-kit/wiki/Why-Sandbox-Kit)
 - [Set up Sandbox Kit from scratch](https://github.com/mosip-asia/sandbox-kit/blob/main/docs/SETUP-FROM-SCRATCH.md)
 - [Use your sandbox](https://github.com/mosip-asia/sandbox-kit/blob/main/docs/USING-YOUR-SANDBOX.md)
 - [Connect with WireGuard VPN](https://github.com/mosip-asia/sandbox-kit/wiki/Connect-to-Sandbox-Kit-with-WireGuard-VPN)
