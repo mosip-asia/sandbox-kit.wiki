@@ -1,14 +1,3 @@
-<h1><span>Connect to a Sandbox Kit deployment</span></h1><p><span>Sandbox Kit uses WireGuard to provide private access to its web applications. Each person connects with their own device and VPN key.</span></p><h2><span>Prerequisites</span></h2><ul><li><span>An active Sandbox Kit deployment and a site address from its operator.</span></li><li><span>A computer with the </span><a href="https://www.wireguard.com/install/"><span><span><span>WireGuard client</span></span></span></a><span> installed.</span></li><li><span>A repository operator with </span><strong><span>Write, Maintain or Admin</span></strong><span> access to run the VPN workflow. If you have that access, you can register your own device; otherwise, ask an operator.</span></li><li><span>Trust appropriate for sandbox access: connected VPN users can currently open Kibana, Kafka UI and the test mail inbox without an additional sign-in. These tools may contain operational information and one-time codes.</span></li></ul><h2><span>1. Create your device key</span></h2><ol start="1"><li><span>Open WireGuard and choose </span><strong><span>Add Empty Tunnel</span></strong><span>.</span></li><li><span>Give the tunnel a recognizable name, such as </span><code dir="ltr">sandbox-kit</code><span>.</span></li><li><span>Copy the displayed </span><strong><span>public key</span></strong><span> and give it to the repository operator.</span></li></ol><p><strong><span>Keep the private key on your device.</span></strong><span> Do not paste it into GitHub or send it to anyone.</span></p><h2><span>2. Register the device</span></h2><p><span>The operator opens </span><strong><span>Actions → Sandbox Kit personal VPN access → Run workflow</span></strong><span> and enters:</span></p><div><div><div>
-Field | Value
--- | --
-operation | add
-environment | The deployment ID from sandbox-kit.config.json, such as sandboxkit
-person | A short lowercase label for the user, such as alex
-device | A lowercase device label, such as laptop
-public_key | The public key created on the device
-
-</div></div></div><p><span>The operator controls the access duration in </span><code dir="ltr">access.personal_vpn_expiry_hours</code><span> in </span><code dir="ltr">sandbox-kit.config.json</code><span>. The current deployment is configured for </span><strong><span>24 hours</span></strong><span>.</span></p># Connect to a Sandbox Kit deployment
-
 Sandbox Kit uses WireGuard to provide private access to its web applications. Each person connects with their own device and VPN key.
 
 ## Prerequisites
