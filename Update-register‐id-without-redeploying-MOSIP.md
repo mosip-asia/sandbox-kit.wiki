@@ -20,8 +20,8 @@ Use the **Sandbox Kit application update** workflow to deploy a new register-id 
    | --- | --- |
    | `operation` | `check` |
    | `environment` | Your deployment ID, for example `sandboxkit` |
-   | `chain_id` | The current chain ID from the orchestrator status |
-   | `image_digest` | The new digest, including the `sha256:` prefix |
+   | `chain_id` | The current chain ID from the orchestrator status. eg. `chain-43210123456` |
+   | `image_digest` | The new digest, including the `sha256:` prefix. eg. `sha256:123ab4c5d6789efg055e7f8a94b76e3f83f15043d8d4318cfd07c4861e1234e5` |
 
 6. Select **Run workflow**, open the new run and wait for it to finish.
 7. Check that the run succeeds and its summary reports the application is ready.
